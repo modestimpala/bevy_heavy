@@ -1,6 +1,6 @@
 [package]
 name = "bevy_heavy"
-version = "0.6.0-dev"
+version = "0.7.0-dev"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 authors = ["Joona Aalto <jondolf.dev@gmail.com>"]
@@ -29,10 +29,20 @@ bevy_reflect = [
 ]
 
 # Enable data serialization/deserialization using `serde`.
-serialize = ["dep:serde", "bevy_math/serialize", "bevy_shape/serialize", "glam_matrix_extras/serde"]
+serialize = [
+    "dep:serde",
+    "bevy_math/serialize",
+    "bevy_shape/serialize",
+    "glam_matrix_extras/serde",
+]
 
 # Enable `approx` to approximate floating point equality comparisons and assertions for types.
-approx = ["dep:approx", "bevy_math/approx", "bevy_shape/approx", "glam_matrix_extras/approx"]
+approx = [
+    "dep:approx",
+    "bevy_math/approx",
+    "bevy_shape/approx",
+    "glam_matrix_extras/approx",
+]
 
 # Enable libm mathematical functions for glam types to ensure consistent outputs
 # across platforms at the cost of losing hardware-level optimization using intrinsics.
